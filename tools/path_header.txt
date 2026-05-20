@@ -1,0 +1,3 @@
+INCLUDE_PATH =\
+-I./ \
+-I..\cx\inc \

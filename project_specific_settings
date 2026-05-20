@@ -1,0 +1,50 @@
+.INCLUDEDIRS : $(PROJECT_DIR)
+.INCLUDE : LintPath
+
+CC = ..\CX\ICCRX
+AS = ..\CX\IASMRX
+LINK = .\CX\ilinkrx
+ELFTOOL = .\CX\IELFTOOL
+
+# Set macros for build program options (compiler and assembler)
+
+#This commented out line includes the -i which shows the include files in the listings. Removed because it makes the listings very large.
+#optimization levels 
+#-On  Optimization None
+#-Ol  Optimization low
+#-Om  Optimization medium
+#-Oh  Optimization High Balanced
+#-Ohs Optimization High favouring speed
+#-Ohz Optimization High favouring size
+
+
+#--remarks
+#--no_cse 
+#--no_unroll 
+#--no_inline 
+#--no_code_motion
+#--no_tbaa 
+#--no_clustering 
+#--no_scheduling 
+#--debug 
+#--use_c++_inline
+#--require_prototypes 
+
+# Standard CFLAGS
+#CFLAGS = -f../include_path_file --core rxv2 --fpu=32 --int=32 $(DBUG_OPTION) -e -Om --only_stdout --silent --no_cse --no_unroll --no_inline --no_code_motion  --no_cross_call --no_clustering --debug -o $(<:b).obj  --dlib_config ..\lib\dlrxflln.h  --double=64 --data_model=f --align_func=1 --endian l  -l ..\listings\$(<:b).lst
+# Speed optimization
+CFLAGS = -f../include_path_file --core rxv2 --fpu=32 --int=32 $(DBUG_OPTION) -e -Oh --only_stdout --silent --debug -o $(<:b).obj  --dlib_config ..\lib\dlrxflln.h  --double=64 --data_model=f --align_func=1 --endian l  -l ..\listings\$(<:b).lst
+
+
+#--no_tbaa
+#--diag_suppress Pa082
+ 
+AFLAGS = -f../include_path_file -r  --endian=l --data_model=f --double=64 --int=32 --core rxv2 --fpu=32 -o ..\obj\$(<:b).obj -l ..\listings\$(<:b).lst
+
+# Add compilers, linkers, etc. to the path that recipes are run with
+
+PATH := C:\lint;$(PATH)
+
+
+PROJ_NAME = VICTORIA_ACU
+

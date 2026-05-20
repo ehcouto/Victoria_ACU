@@ -1,0 +1,1 @@
+.\lib_EmbOS\osRx2dll_FDP.a

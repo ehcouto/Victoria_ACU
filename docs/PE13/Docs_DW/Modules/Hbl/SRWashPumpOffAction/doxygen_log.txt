@@ -1,0 +1,16 @@
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRConfig/SRHbl_prm.h:6: warning: missing title after \defgroup CLASS_B
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRConfig/SRHbl_prv.h:6: warning: missing title after \defgroup CLASS_B
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRConfig/SRHblDefs_prm.h:6: warning: missing title after \defgroup CLASS_B
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRConfig/SRProductMgr_prm.h:6: warning: missing title after \defgroup CLASS_B
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRConfig/SRProductMgr_prv.h:6: warning: missing title after \defgroup CLASS_B
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.c:11: warning: missing title after \defgroup CLASS_B
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.h:6: warning: multiple use of section label 'Applicable_Documents' while adding section, (first occurrence: C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.c, line 8)
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.h:9: warning: missing title after \defgroup CLASS_B
+Revision1_0:-1: warning: multiple use of section label 'Revision1_0', (first occurrence: C:/Data/Nucleus_Dev/VICTORIA_ACU/docs/PE13/Docs_DW/Modules/Hbl/SRWashPumpOffAction/Doxygen_Complement/_7_classb.h, line 8)
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRConfig/SRHbl_prm.h:19: warning: Member HBL_LOAD_HANDLER_FEATURE (macro definition) of file SRHbl_prm.h is not documented.
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.c:63: warning: Member SYSTEM_ENABLE_TASKSEQUENCE (macro definition) of file SRWashPumpOffAction.c is not documented.
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.c:169: warning: return type of member SRWashPumpOffAction__Start is not documented
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.c:190: warning: return type of member SRWashPumpOffAction__Stop is not documented
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.h:28: warning: Member SRWASHPUMPOFFACTION_FEATURE (macro definition) of file SRWashPumpOffAction.h is not documented.
+C:/Data/Nucleus_Dev/VICTORIA_ACU/source/ProjectSpecific/Hbl/SRActions/SRWashPumpOffAction/SRWashPumpOffAction.h:38: warning: Member WASHPUMPOFF_ACTION_REGISTER (macro definition) of file SRWashPumpOffAction.h is not documented.
+error: failed to run html help compiler on index.hhp

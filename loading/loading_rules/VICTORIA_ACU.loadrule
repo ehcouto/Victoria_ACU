@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Built from the sandbox "C:\Data\Nucleus_Dev" and the workspace "VICTORIA_ACU"--><!--Generated: 2022-06-09 13.58.40--><scm:sourceControlLoadRule eclipseProjectOptions="import" version="1" xmlns:scm="http://com.ibm.team.scm">
+    <itemLoadRule alternateName="DriverAPI">
+        <component itemId="_WmqaoEhEEeWJ9ss2TZmwzw"/>
+        <!-- <component name="Driver_APIs" /> -->
+        <item itemId="_Z9WCkEhEEeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <item repositoryPath="/DriverAPIs" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Driver/API"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_ifnE4OIrEeqapKegs5bjsg"/>
+        <!-- <component name="ceedling" /> -->
+        <parentFolder itemId="_ifnE5OIrEeqapKegs5bjsg" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/tests/common"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_7nrRUG22EeWmyIImHGY9Dw"/>
+        <!-- <component name="HBL_DISH_CORE" /> -->
+        <parentFolder itemId="_7nrRVG22EeWmyIImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Hbl"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_0f6YcDW4Eeu1T4AZ15wE2Q"/>
+        <!-- <component name="TTS_Dish" /> -->
+        <parentFolder itemId="_0f6YdDW4Eeu1T4AZ15wE2Q" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/tests"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="lib_EmbOS">
+        <component itemId="_UsjpMODBEeqapKegs5bjsg"/>
+        <!-- <component name="SEGGER_EMBOS" /> -->
+        <item itemId="_EvVcABUNEeurL8Rok3k9ww" itemType="folder"/>
+        <!-- <item repositoryPath="/embOS/rx/v5.12/RX_IAR_v4" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="EmbOS">
+        <component itemId="_UsjpMODBEeqapKegs5bjsg"/>
+        <!-- <component name="SEGGER_EMBOS" /> -->
+        <item itemId="_bPzasBR9Eeu6LP7hfVi2zw" itemType="folder"/>
+        <!-- <item repositoryPath="/embOS/rx/v5.12/source" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Driver"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="Mcl">
+        <component itemId="_dC44EH_QEeapsOrIG8CNhg"/>
+        <!-- <component name="MCL_PM_FOC_FLOATING" /> -->
+        <item itemId="_F_-goH_REeapsOrIG8CNhg" itemType="folder"/>
+        <!-- <item repositoryPath="/Mcl_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="SRMotorSafetyMgr">
+        <component itemId="_bJG5kPsWEeWKr7Rd5zMvWQ"/>
+        <!-- <component name="SRMOTORSAFETY_2_0" /> -->
+        <item itemId="_MqOTEIuuEean-eoFEMCrog" itemType="folder"/>
+        <!-- <item repositoryPath="/SRMotorSafetyMgr_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="SRCurrentUnbalance">
+        <component itemId="_X1urENbDEeittpk4c6ADvA"/>
+        <!-- <component name="SR_APPLICATION_DISH_MCU" /> -->
+        <item itemId="_WUkpUCkgEemWbt9UFXA4zg" itemType="folder"/>
+        <!-- <item repositoryPath="/SRCurrentUnbalance/SRCurrentUnbalance_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Common"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="SRMotorSwitch">
+        <component itemId="_X1urENbDEeittpk4c6ADvA"/>
+        <!-- <component name="SR_APPLICATION_DISH_MCU" /> -->
+        <item itemId="_i8WCICkgEemWbt9UFXA4zg" itemType="folder"/>
+        <!-- <item repositoryPath="/SRMotorSwitch/SRMotorSwitch_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Common"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_1XvFwA7_EeuGZrSLTuKCEw"/>
+        <!-- <component name="IAR_RX_V4.10" /> -->
+        <parentFolder itemId="_Z6vTMA8BEeuVrMKtHLN_LA" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/v4.10" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_oQpc8EZ_EeWJ9ss2TZmwzw"/>
+        <!-- <component name="SERVICE_CORE" /> -->
+        <parentFolder itemId="_oQpc9EZ_EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Service"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <parentFolder itemId="_gxdhEPOLEea_a8_GixO0pw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/editor" /> -->
+        <sandboxRelativePath includeRepositoryPath="true" pathPrefix="/VICTORIA_ACU"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="ProjectSpecific">
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <item itemId="_TEA6kBKbEeqNEbJYWpwU_Q" itemType="folder"/>
+        <!-- <item repositoryPath="/ProjectSpecificFolder/ProjectSpecific_v0" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source"/>
+    </itemLoadRule>
+    <itemLoadRule>
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <item itemId="_w_WXsNkwEei6UNwokn5q7g" itemType="file"/>
+        <!-- <item repositoryPath="/McuBuildTemplateRX/config.icf" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source"/>
+    </itemLoadRule>
+    <itemLoadRule>
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <item itemId="_0DzAINkwEei6UNwokn5q7g" itemType="file"/>
+        <!-- <item repositoryPath="/McuBuildTemplateRX/makefile.dat" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU"/>
+    </itemLoadRule>
+    <itemLoadRule>
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <item itemId="_eLNT0HGtEemvVZp4OorNvw" itemType="file"/>
+        <!-- <item repositoryPath="/McuBuildTemplateRX/project_specific_settings" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <parentFolder itemId="_icX2cNkwEei6UNwokn5q7g" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/McuBuildTemplateRX/tools" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/tools"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="loading_rules">
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <item itemId="_6Hiv4PLYEeakbIgaJrd2Gg" itemType="folder"/>
+        <!-- <item repositoryPath="/loading" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/loading"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="settingfile.bin">
+        <component itemId="_2vYE8I7lEeapsOrIG8CNhg"/>
+        <!-- <component name="PROJECT_SPECIFIC" /> -->
+        <item itemId="_xP4PwVi5EeqQq8ogSE9Y-w" itemType="file"/>
+        <!-- <item repositoryPath="/T00000094.bin" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/exe"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_jajGIEZ-EeWJ9ss2TZmwzw"/>
+        <!-- <component name="HBL_CORE_LLI" /> -->
+        <parentFolder itemId="_jajGJEZ-EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Hbl"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="ModelSharedUtils">
+        <component itemId="_WZdiQdGfEeqqu6mKen3eiQ"/>
+        <!-- <component name="DISH_SHARED_UTILS_MODELS" /> -->
+        <item itemId="_0dO34NGfEeqqu6mKen3eiQ" itemType="folder"/>
+        <!-- <item repositoryPath="/Dish_SharedUtils" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Common"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_cxSW0L9WEeW-EstoBRGxnA"/>
+        <!-- <component name="APPLICATION_CORE_REVEAL_MCU" /> -->
+        <parentFolder itemId="_cxSW1L9WEeW-EstoBRGxnA" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_W_jCoBCgEeaDJcZsSok9wA"/>
+        <!-- <component name="COMMON_CORE_TASKS" /> -->
+        <parentFolder itemId="_W_jCpBCgEeaDJcZsSok9wA" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Common"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="ModelProcesses">
+        <component itemId="_w-ws4J20EemAgaQ43hAeHw"/>
+        <!-- <component name="APPLICATION_DISH_PROCESS_MODELS" /> -->
+        <item itemId="_BTd3MJ3FEem8yMENIVycXg" itemType="folder"/>
+        <!-- <item repositoryPath="/ProcessCode" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Application/ApplicationDish/Processes"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_jdP00EZ-EeWJ9ss2TZmwzw"/>
+        <!-- <component name="HBL_CORE_ACU_GI" /> -->
+        <parentFolder itemId="_jdP01EZ-EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Hbl"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_QZHiwBUyEeuke7eUKuzSKg"/>
+        <!-- <component name="ThrowTheSwitch" /> -->
+        <parentFolder itemId="_QZHixBUyEeuke7eUKuzSKg" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_Ra_vQHghEeWmyYImHGY9Dw"/>
+        <!-- <component name="COMMON_CORE_BASIC" /> -->
+        <parentFolder itemId="_RbAWUHghEeWmyYImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Common"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="Mci">
+        <component itemId="_7Vi6gMXREeW88t8mV_4v7Q"/>
+        <!-- <component name="MCI_2_0" /> -->
+        <item itemId="_D3LqwIubEean-eoFEMCrog" itemType="folder"/>
+        <!-- <item repositoryPath="/Mci2_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_jefyAUZ-EeWJ9ss2TZmwzw"/>
+        <!-- <component name="HBL_CORE_ACU_PILOT" /> -->
+        <parentFolder itemId="_jegZEkZ-EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Hbl"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="VICTORIA_ACU">
+        <component itemId="_Kic38KKcEeamrb_I84GFsQ"/>
+        <!-- <component name="_PROJECT_TEMPLATE" /> -->
+        <item itemId="_P-TcoKKcEeamrb_I84GFsQ" itemType="folder"/>
+        <!-- <item repositoryPath="/ProjectTemplate" /> -->
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_5OjZYHggEeWmyYImHGY9Dw"/>
+        <!-- <component name="COMMON_CORE_CLASSB" /> -->
+        <parentFolder itemId="_5OjZZHggEeWmyYImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Common"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_r4tiEHdOEeWmyIImHGY9Dw"/>
+        <!-- <component name="APPLICATION_CORE_REVEAL_BASIC" /> -->
+        <parentFolder itemId="_r4tiFHdOEeWmyIImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_c5aawEaGEeWJ9ss2TZmwzw"/>
+        <!-- <component name="APPLICATION_CORE_ACU" /> -->
+        <parentFolder itemId="_c5aaxEaGEeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="Filters">
+        <component itemId="_j7E_oSDgEea8stQX484ryA"/>
+        <!-- <component name="MCL_MICROBLOCKS" /> -->
+        <item itemId="_3F258ATTEeeQT9qnyLe6Eg" itemType="folder"/>
+        <!-- <item repositoryPath="/Filters/Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci/Mcl/MicroBlocks"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="ObserverPmsm">
+        <component itemId="_j7E_oSDgEea8stQX484ryA"/>
+        <!-- <component name="MCL_MICROBLOCKS" /> -->
+        <item itemId="_5CovsATTEeeQT9qnyLe6Eg" itemType="folder"/>
+        <!-- <item repositoryPath="/ObserverPmsm/Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci/Mcl/MicroBlocks"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="Pi">
+        <component itemId="_j7E_oSDgEea8stQX484ryA"/>
+        <!-- <component name="MCL_MICROBLOCKS" /> -->
+        <item itemId="_5fpb0ATTEeeQT9qnyLe6Eg" itemType="folder"/>
+        <!-- <item repositoryPath="/Pi/Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci/Mcl/MicroBlocks"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="PwmModulation">
+        <component itemId="_j7E_oSDgEea8stQX484ryA"/>
+        <!-- <component name="MCL_MICROBLOCKS" /> -->
+        <item itemId="_6Bin8ATTEeeQT9qnyLe6Eg" itemType="folder"/>
+        <!-- <item repositoryPath="/PwmModulation/Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci/Mcl/MicroBlocks"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="Math">
+        <component itemId="_j7E_oSDgEea8stQX484ryA"/>
+        <!-- <component name="MCL_MICROBLOCKS" /> -->
+        <item itemId="_4cn4kATTEeeQT9qnyLe6Eg" itemType="folder"/>
+        <!-- <item repositoryPath="/Math/Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci/Mcl/MicroBlocks"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="ClrkPark">
+        <component itemId="_j7E_oSDgEea8stQX484ryA"/>
+        <!-- <component name="MCL_MICROBLOCKS" /> -->
+        <item itemId="_zBaNEATTEeeQT9qnyLe6Eg" itemType="folder"/>
+        <!-- <item repositoryPath="/ClrkPark/Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Mci/Mcl/MicroBlocks"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_oYPSsEZ_EeWJ9ss2TZmwzw"/>
+        <!-- <component name="SERVICE_NVDATA" /> -->
+        <parentFolder itemId="_oYPStEZ_EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Service"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_jflXIEZ-EeWJ9ss2TZmwzw"/>
+        <!-- <component name="HBL_CORE_ACU_LOAD" /> -->
+        <parentFolder itemId="_jflXJEZ-EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Hbl"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_JlIIoI09EeWjWf37Tgbr8A"/>
+        <!-- <component name="GENERIC_TOOLS" /> -->
+        <parentFolder itemId="_JlIIpI09EeWjWf37Tgbr8A" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/tools"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_xV3tQHgdEeWmyYImHGY9Dw"/>
+        <!-- <component name="APPLICATION_CORE_REVEAL_ACU_HMI" /> -->
+        <parentFolder itemId="_xV3tRHgdEeWmyYImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_DErRQEp_EeWJ9ss2TZmwzw"/>
+        <!-- <component name="APPLICATION_DISH_CORE" /> -->
+        <parentFolder itemId="_DErRREp_EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Application"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="MciParametersLoader">
+        <component itemId="_XpgOIb4aEeeow_BfH2MPwg"/>
+        <!-- <component name="MCI_PARAMETERS_LOADER" /> -->
+        <item itemId="_0yNa8L4gEeeow_BfH2MPwg" itemType="folder"/>
+        <!-- <item repositoryPath="/MciParametersLoader_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_IKh1cD92EeWJ9ss2TZmwzw"/>
+        <!-- <component name="HBL_CORE_ACU" /> -->
+        <parentFolder itemId="_IKh1dD92EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Hbl"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_fvLt4HjiEeWmyYImHGY9Dw"/>
+        <!-- <component name="APPLICATION_CORE_ACU_HMI" /> -->
+        <parentFolder itemId="_fvLt5HjiEeWmyYImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_7mjP8G22EeWmyIImHGY9Dw"/>
+        <!-- <component name="COMMON_DISH_CONFIG" /> -->
+        <parentFolder itemId="_7mjP9G22EeWmyIImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Common"/>
+    </parentLoadRule>
+    <parentLoadRule>
+        <component itemId="_DLY9QEp_EeWJ9ss2TZmwzw"/>
+        <!-- <component name="APPLICATION_DISH_CONFIG" /> -->
+        <parentFolder itemId="_DLY9REp_EeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Application"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="ModelMonitors">
+        <component itemId="_w4lMYJ20EemAgaQ43hAeHw"/>
+        <!-- <component name="APPLICATION_DISH_MONITOR_MODELS" /> -->
+        <item itemId="_mBbAIJ21EemNRoZsDLPzzA" itemType="folder"/>
+        <!-- <item repositoryPath="/MonitorCode" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Application/ApplicationDish/Monitors"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_7poZIG22EeWmyIImHGY9Dw"/>
+        <!-- <component name="HBL_DISH_CONFIG" /> -->
+        <parentFolder itemId="_7poZJG22EeWmyIImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Hbl"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="BoardDebugging">
+        <component itemId="_-hLN4NDmEeWnN6hSMszwjA"/>
+        <!-- <component name="BOARD_DEBUGGING" /> -->
+        <item itemId="_miqi0YvREeapsOrIG8CNhg" itemType="folder"/>
+        <!-- <item repositoryPath="/BoardDebugging_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="Hbl_Core">
+        <component itemId="_IgMjcD92EeWJ9ss2TZmwzw"/>
+        <!-- <component name="HBL_CORE" /> -->
+        <item itemId="_YjtA8EaVEeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <item repositoryPath="/Hbl" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Hbl"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_KWDo8OfVEey47tl6FYAGyQ"/>
+        <!-- <component name="Docs_DW" /> -->
+        <parentFolder itemId="_KWDo9OfVEey47tl6FYAGyQ" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/docs/PE13"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="PlantModels">
+        <component itemId="_d9WEMT75EeevmJA6Xu5dfg"/>
+        <!-- <component name="SIM_ARCH_MODELS" /> -->
+        <item itemId="_XNRe8Fi4EeqQq8ogSE9Y-w" itemType="folder"/>
+        <!-- <item repositoryPath="/C_Plant_Models/PMSM" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/ProjectSpecific"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_7jnQsW22EeWmyIImHGY9Dw"/>
+        <!-- <component name="COMMON_DISH_CORE" /> -->
+        <parentFolder itemId="_7jn3wm22EeWmyIImHGY9Dw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Common"/>
+    </parentLoadRule>
+    <itemLoadRule>
+        <component itemId="_xF_IIFXmEeerqcreEwRVxQ"/>
+        <!-- <component name="MCI_SLFAC" /> -->
+        <item itemId="_3I-BwGWeEeeOrMLGKaYXdw" itemType="folder"/>
+        <!-- <item repositoryPath="/Mci/IIRFilter" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Common"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="SRMCAtodAPI">
+        <component itemId="_OyLKMHmSEeWm_O98ucCJwg"/>
+        <!-- <component name="MC_DRIVER_APIS" /> -->
+        <item itemId="_e8e1YIuhEean-eoFEMCrog" itemType="folder"/>
+        <!-- <item repositoryPath="/SRMCAPI/SRMCAtodAPI/SRMCAtodAPI_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Driver/API"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="SRMCPwmAPI">
+        <component itemId="_OyLKMHmSEeWm_O98ucCJwg"/>
+        <!-- <component name="MC_DRIVER_APIS" /> -->
+        <item itemId="_e8utAIuhEean-eoFEMCrog" itemType="folder"/>
+        <!-- <item repositoryPath="/SRMCAPI/SRMCPwmAPI/SRMCPwmAPI_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Driver/API"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_iNqiUPFpEeicK-4mGtaDgA"/>
+        <!-- <component name="APPLICATION_DISH_MCU" /> -->
+        <parentFolder itemId="_iNqiVPFpEeicK-4mGtaDgA" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <exclude>
+            <filter name="RemoteFunctions"/>
+        </exclude>
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/Category/Application/ApplicationDish"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="SRMCPwm">
+        <component itemId="_IH4ZYBWqEeqtfpbLpBOY7A"/>
+        <!-- <component name="RX24T_66T_MC_DRIVERS" /> -->
+        <item itemId="_Q1dYEBWrEeqWWeCMMZvIYw" itemType="folder"/>
+        <!-- <item repositoryPath="/SRMCDrivers/SRMCPwm/SRMCPwm_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Driver"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="SRMCAtod">
+        <component itemId="_IH4ZYBWqEeqtfpbLpBOY7A"/>
+        <!-- <component name="RX24T_66T_MC_DRIVERS" /> -->
+        <item itemId="_H-94gBWrEeqWWeCMMZvIYw" itemType="folder"/>
+        <!-- <item repositoryPath="/SRMCDrivers/SRMCAtod/SRMCAtod_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Driver"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="API">
+        <component itemId="_vdUK8LjGEeamrb_I84GFsQ"/>
+        <!-- <component name="COMM_API220" /> -->
+        <item itemId="_zVF_UL1cEeamrb_I84GFsQ" itemType="folder"/>
+        <!-- <item repositoryPath="/Comm_Api220_Core_API" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application/Reveal_Basic/API220MotorControl"/>
+    </itemLoadRule>
+    <itemLoadRule alternateName="API220MotorControl">
+        <component itemId="_vdUK8LjGEeamrb_I84GFsQ"/>
+        <!-- <component name="COMM_API220" /> -->
+        <item itemId="_bEyzQLriEeamrb_I84GFsQ" itemType="folder"/>
+        <!-- <item repositoryPath="/Comm_Api220_Core_Server" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Application/Reveal_Basic"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_mHtGEKdlEeamrb_I84GFsQ"/>
+        <!-- <component name="RX24T_Drivers" /> -->
+        <parentFolder itemId="_LIf4MKdmEeamrb_I84GFsQ" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/Driver" /> -->
+        <exclude>
+            <filter name="EmbOS"/>
+            <filter name="Dma"/>
+        </exclude>
+        <sandboxRelativePath includeRepositoryPath="true" pathPrefix="/VICTORIA_ACU/source/XCategory"/>
+    </parentLoadRule>
+    <itemLoadRule alternateName="MasterCommander">
+        <component itemId="_VlY-0IvQEeapsOrIG8CNhg"/>
+        <!-- <component name="MASTER_COMMANDER" /> -->
+        <item itemId="__ATWYIvREeapsOrIG8CNhg" itemType="folder"/>
+        <!-- <item repositoryPath="/MasterCommander_Core" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Common"/>
+    </itemLoadRule>
+    <parentLoadRule>
+        <component itemId="_ymp_wEaFEeWJ9ss2TZmwzw"/>
+        <!-- <component name="COMMON_CORE_ACU" /> -->
+        <parentFolder itemId="_ymp_xEaFEeWJ9ss2TZmwzw" itemType="folder"/>
+        <!-- <parentFolder repositoryPath="/" /> -->
+        <sandboxRelativePath pathPrefix="/VICTORIA_ACU/source/XCategory/Common"/>
+    </parentLoadRule>
+</scm:sourceControlLoadRule>

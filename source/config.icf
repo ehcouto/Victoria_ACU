@@ -1,0 +1,339 @@
+/**
+ *  @file		Config.icf       
+ *
+ *  @brief      This file contains the linker configurations related to RX24T micro
+ *
+ *  @details    The Flash Memory page size is 0x40000 bytes (256K); it can be 0x20000 (128K) or 0x80000 (512K).
+ * 				Size of SETTINGFILE_SIZE size shall be multiple of 0x400 
+ *				
+ *				The Data Flash Memory page size is 0x2000 bytes.
+ *
+ *  @copyright  Copyright 2014-$Date: 2016/03/16 14:15:12EDT $. Whirlpool Corporation. All rights reserved - CONFIDENTIAL
+ */
+//---------------------------------------------------------------------------------------------------------------------
+
+/*=======================================================================================================*/
+/* Memory Map for RX24T Micro-controller. Only modify the value as per the micro specification
+/*-------------------------------------------------------------------------------------------------------*/
+
+/*-Memory Regions-*/
+define symbol __FLASH_TOTAL_SIZE                    = 0x40000;      // 256K Total Flash
+define symbol __RAM_TOTAL_SIZE                      = 0x8000;       // 32K Total RAM
+define symbol __DATAFLASH_TOTAL_SIZE                = 0x2000;       // 8K DataFlash size used by NVDATA module
+define symbol __SettingFile_X_Size__   	   	    	= 0x4800;	    // This shall be in multiple size of Erase block size which is 0x800
+
+
+/*------------ End of Memory Map ------------------------------------------------------------------------*/
+
+
+/*=======================================================================================================*/
+/* FIT Table Offset - Default value (0x80)                                                               */
+/* - Do not change it unless this project needs to work with Legacy project where it's set to 0x400      */
+/*-------------------------------------------------------------------------------------------------------*/
+define exported symbol _FIT_TABLE_OFFSET                                     = 0x80;
+
+/*------------ End of FIT Table Offset ------------------------------------------------------------------*/
+
+
+
+
+/*=======================================================================================================*/
+/* Mapping the sections - Do not change
+/*-------------------------------------------------------------------------------------------------------*/
+
+/*-Do not change the below symbols */
+define symbol __IAP_Size                                        = 0x3000;
+
+define symbol ___ICFEDIT_region_RAM_start__                     = 0x00000004;
+define symbol ___ICFEDIT_region_RAM_end__                       = (__RAM_TOTAL_SIZE - 1);
+
+define symbol ___ICFEDIT_region_ROM_start__                     = (0xFFFFFFFF - __FLASH_TOTAL_SIZE + 1);
+define symbol ___ICFEDIT_region_ROM_end__                       = (___ICFEDIT_region_ROM_start__ + __FLASH_TOTAL_SIZE - __IAP_Size - __SettingFile_X_Size__ - 1); 
+
+define symbol __DataFlash_Start__      	                        = 0x00100000;
+define symbol __DataFlash_End__        	                        = (__DataFlash_Start__ + __DATAFLASH_TOTAL_SIZE - 1);
+
+define symbol __SettingFile_X_Start__                           = (___ICFEDIT_region_ROM_end__ + 1);
+
+define memory mem with size = 4G;
+
+// Compatibility check - required for RX_IAR_v4
+define exported symbol __link_file_version_4 = 1;
+
+
+/*------------ End of Memory Map ------------------------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* Fuse configuration
+/*-------------------------------------------------------------------------------------------------------*/
+
+// ID Code Protection
+// This feature can be enabled by defining first ID Byte with 0x45, then 15 arbitrary bytes
+// E.g. ID Code 0x45554E50524F54454354204D4943524F
+define exported symbol __ID_BYTES_1_4   = 0x45554E50;
+define exported symbol __ID_BYTES_5_8   = 0x524F5445;
+define exported symbol __ID_BYTES_9_12  = 0x4354204D;
+define exported symbol __ID_BYTES_13_16 = 0x4943524F;
+
+///////////////////////// Endianess Configuration /////////////////////////////////////////
+// Endian Select Register (MDE)
+// Choose between Little endian=0xFFFFFFFF or Big endian=0xFFFFFFF8
+define exported symbol __MDES           = 0xFFFFFFFF;
+
+//////////////////////// Watchdog Configuration ///////////////////////////////////////////
+// Option Function Select Register 0 (OFS0)
+// b1 - (0)IWDT is automatically activated in auto-start mode after a reset
+//
+// b3, b2 IWDTTOPS[1:0] IWDT Timeout Period Select b3 b2
+//      0 0: 128 cycles (007Fh)
+//      0 1: 512 cycles (01FFh)
+//      1 0: 1024 cycles (03FFh)
+//      1 1: 2048 cycles (07FFh)
+//
+// b7 to b4 IWDTCKS[3:0] IWDT Clock Frequency Division Ratio Select
+//      0 0 0 0:  1 (Cycle period: 131 ms)
+//      0 0 1 0:  1/16 (Cycle period: 2.10 s)
+//      0 0 1 1:  1/32 (Cycle period: 4.19 s)
+//      0 1 0 0:  1/64 (Cycle period: 8.39 s)
+//      1 1 1 1:  1/128 (Cycle period: 16.8 s)
+//      0 1 0 1:  1/256 (Cycle period: 33.6 s)
+
+//below setting configures 524288 micro seconds timeout ( 4096 cycles with 1/16 division ration)
+define exported symbol __OFS0           = 0xFFFFFF25;
+
+// Option Function Select Register 1 (OFS1)
+// b8 - (0) HOCO is enabled by default after a reset
+//
+// b2 - (0) LVDAS - Voltage monitoring 0 reset is enabled after a reset
+//
+// b1, b0 VDSEL[1:0] Voltage Detection 0 Level Select
+//      0 0: 3.84V
+//      0 1: 2.82V
+//      1 0: 2.51V
+
+// Option Function Select Register 1 (OFS1)
+define exported symbol __OFS1           = 0xFFFFFEF9;
+
+/*------------ End of Fuse Configuration ----------------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* RESET Information region - Do not modify
+/*-------------------------------------------------------------------------------------------------------*/
+define exported symbol FLASH_START_ADDRESS      = 0xFFFFFFFF;
+define symbol RESETINFO_HEADER_SIZE             = 56;
+define symbol RESETINFO_HEADER_START            = ___ICFEDIT_region_RAM_start__;
+define symbol RESETINFO_HEADER_END              = RESETINFO_HEADER_START + RESETINFO_HEADER_SIZE;
+
+define symbol RESETINFO_FOOTER_SIZE             = 44;
+define symbol RESETINFO_FOOTER_START            = ___ICFEDIT_region_RAM_end__ - RESETINFO_FOOTER_SIZE;
+define symbol RESETINFO_FOOTER_END              = ___ICFEDIT_region_RAM_end__;
+
+define symbol APPLICATION_RAM_region_start      = RESETINFO_HEADER_END;
+define symbol APPLICATION_RAM_region_end        = RESETINFO_FOOTER_START;
+
+define region RESETINFO_HEADER_region           = mem:[from RESETINFO_HEADER_START         to RESETINFO_HEADER_END  ];
+define region RESETINFO_FOOTER_region           = mem:[from RESETINFO_FOOTER_START         to RESETINFO_FOOTER_END  ];
+
+do not initialize  { section .RESET_INFO_HEADER, section .RESET_INFO_FOOTER};
+
+place in RESETINFO_HEADER_region   { section .RESET_INFO_HEADER  };
+place in RESETINFO_FOOTER_region   { section .RESET_INFO_FOOTER  };
+
+/*------------ End of RESET Information region ----------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* Memory region allocation
+/*-------------------------------------------------------------------------------------------------------*/
+define region ROM_region16 = mem:[from ___ICFEDIT_region_ROM_start__ to ___ICFEDIT_region_ROM_end__];
+define region RAM_region16 = mem:[from APPLICATION_RAM_region_start to APPLICATION_RAM_region_end];
+define region ROM_region24 = mem:[from ___ICFEDIT_region_ROM_start__ to ___ICFEDIT_region_ROM_end__];
+define region RAM_region24 = mem:[from APPLICATION_RAM_region_start to APPLICATION_RAM_region_end];
+define region ROM_region32 = mem:[from ___ICFEDIT_region_ROM_start__ to ___ICFEDIT_region_ROM_end__];
+define region RAM_region32 = mem:[from APPLICATION_RAM_region_start to APPLICATION_RAM_region_end];
+
+define block HEAP     with alignment = 4, size = _HEAP_SIZE { };
+define block USTACK   with alignment = 4, size = _USTACK_SIZE { };
+define block ISTACK   with alignment = 4, size = _ISTACK_SIZE { };
+define block STACK_OVERFLOW_SIGNATURE  with alignment = 4, size = 0x10{};
+define block STACK_UNDERFLOW_SIGNATURE  with alignment = 4, size = 0x10{};
+
+define block SR_SIGNATURE_SECTION { ro section .sr_signature_section };
+
+
+define block TASKS_STACK    with alignment = 4, fixed order {section TASKS_STACK_SIG_BEFORE_THREADS,
+                                                             section TASKS_STACK_MAIN_THREAD,
+                                                             section TASKS_STACK_SIG_BETWEEN_THREADS_1,
+                                                             section TASKS_STACK_APPMGR_THREAD,
+                                                             section TASKS_STACK_SIG_BETWEEN_THREADS_2,
+                                                             section TASKS_STACK_BACKGROUND_THREAD,
+                                                             section TASKS_STACK_SIG_BETWEEN_THREADS_3,
+                                                             section TASKS_STACK_COMMUNICATION_THREAD,
+                                                             section TASKS_STACK_SIG_BETWEEN_THREADS_4,
+                                                             section TASKS_STACK_FASTAPPMGR_THREAD,
+                                                             section TASKS_STACK_SIG_BETWEEN_THREADS_5,
+                                                             section TASKS_STACK_PROGRAMMINGASYNCH_THREAD,
+                                                             section TASKS_STACK_SIG_AFTER_THREADS };
+ 
+define block STACKS                     with alignment = 4, fixed order
+                                        {   block STACK_OVERFLOW_SIGNATURE,
+                                            block ISTACK,
+                                            block TASKS_STACK,
+                                            block USTACK,
+                                            block STACK_UNDERFLOW_SIGNATURE };
+                                            
+do not initialize                       {   readwrite section TASKS_STACK,
+                                            readwrite section TASKS_STACK_SIG1,
+                                            readwrite section TASKS_STACK_SIG2 };                                            
+                                            
+/*------------ End of memory region allocation ---------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* NVData Configuration
+/*-------------------------------------------------------------------------------------------------------*/
+define exported symbol ___DataFlash_Start               = __DataFlash_Start__;
+define exported symbol ___DataFlash_End                 = __DataFlash_End__;
+
+define region DATA_FLASH_region = mem:[from __DataFlash_Start__ to __DataFlash_End__];
+"DATAFLASH":place in DATA_FLASH_region          { ro section .dataflash* };
+
+define block _NVDATA_SECTION_HEADER             { rw section _header_segment };
+define block _NVDATA_SECTION_APPLIANCE          { rw section _appliance_segment };
+define block _NVDATA_SECTION_STATISTICS         { rw section _statistics_segment };
+define block _NVDATA_SECTION_STATIC_CFG         { rw section _static_cfg_segment };
+
+place at start of  	RAM_region32                { block _NVDATA_SECTION_HEADER,
+                                                  block _NVDATA_SECTION_APPLIANCE,
+                                                  block _NVDATA_SECTION_STATISTICS,
+                                                  block _NVDATA_SECTION_STATIC_CFG };
+
+/*------------ End of NVData Configuration ---------------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* Setting file Configuration
+/*-------------------------------------------------------------------------------------------------------*/
+define exported symbol ___SetingFile_Size               = __SettingFile_X_Size__;
+define exported symbol ___SetingFile_Start              = __SettingFile_X_Start__;
+define exported symbol ___SetingFile_End                = __SettingFile_X_Start__ + __SettingFile_X_Size__ - 1;
+define exported symbol ___RAM_Start                     = ___ICFEDIT_region_RAM_start__;
+define exported symbol ___RAM_Size                      = (___ICFEDIT_region_RAM_end__ - ___ICFEDIT_region_RAM_start__);
+define exported symbol ___RAM_End                       = ___ICFEDIT_region_RAM_end__;
+
+define region SETTINGFILE_region                        = mem:[from __SettingFile_X_Start__ to ___SetingFile_End];
+place at start of SETTINGFILE_region                    { readonly section .settingfile* };
+
+/*------------ End of Setting file Configuration ---------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* ClassB-Configuration - Do not modify
+/*-------------------------------------------------------------------------------------------------------*/
+// Flash CRC is stored at the start of the Flash for RX micro 
+// CRC is stored at the _MICRO_FLASH_CRC = __ICFEDIT_region_ROM_start__
+define symbol _MICRO_FLASH_START = ___ICFEDIT_region_ROM_start__ + 4;     // checksum on RAM  start
+define symbol _MICRO_FLASH_END   = ___ICFEDIT_region_ROM_end__ - 0x100;   // CRC to be calculated excluding the last 0x100 bytes as Debugger alters them
+
+/* Flash test range symbols are exported and referred in the Micro.c file */
+export symbol _MICRO_FLASH_START;
+export symbol _MICRO_FLASH_END;
+
+define block MICRO_CRC_BLOCK { ro section .checksum };  
+place at start of  	ROM_region32     { block MICRO_CRC_BLOCK };
+
+/*------------ End of ClassB Configuration -------------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* IAP (In-Application Programming) configuration for Application project - Do not modify
+/*-------------------------------------------------------------------------------------------------------*/
+define symbol ___ICFEDIT_INTERRUPT_TABLE_start__           = ___ICFEDIT_region_ROM_start__ + 4;	//Checksum stored at the start of the ROM 
+define symbol ___NON_MASKABLE_JUMP_INTERRUPT_TABLE_start__ = 0xFFFFFF80;
+
+place at address mem:___NON_MASKABLE_JUMP_INTERRUPT_TABLE_start__ { readonly section Non_Maskable_Jump_interrupt_table };
+
+
+define symbol _APPL_BLOCK_1_START = ___ICFEDIT_region_ROM_start__ + 4;     // checksum is placed on RAM  start
+define symbol _APPL_BLOCK_1_END   = ___ICFEDIT_region_ROM_end__ - 0x100;   // CRC to be calculated excluding the last 0x100 bytes as Debugger alters them
+
+/* Flash test range symbols are exported and referred in the makefile.bat file and also in the FITMgr_prv.h file */
+export symbol _APPL_BLOCK_1_START;
+export symbol _APPL_BLOCK_1_END;
+
+export symbol ___ICFEDIT_region_ROM_start__;
+export symbol ___ICFEDIT_region_ROM_end__;
+
+export symbol ___ICFEDIT_region_RAM_start__;
+export symbol ___ICFEDIT_region_RAM_end__;
+
+export symbol ___ICFEDIT_INTERRUPT_TABLE_start__;
+
+/* This address is shared with the IAP Software */
+/* Edit only if the FIT Table start address is different then the below */
+define symbol __FIT_APPLICATION_TABLE_start__ = ___ICFEDIT_INTERRUPT_TABLE_start__ + _FIT_TABLE_OFFSET;
+place at address mem:__FIT_APPLICATION_TABLE_start__ { readonly section FIT_APPL_TABLE_REGION };
+
+define symbol IAP_WPART_SIZE                                           = 12; //10 actual size + 2 for alignment
+define exported symbol _IAP_WPART_NUMBER                               = (FLASH_START_ADDRESS - __IAP_Size + 1) + 4; //+4 as used for crc region    
+
+/*------------ End of IAP Configuration       ----------------------------------------------------------*/
+
+
+
+
+
+/*=======================================================================================================*/
+/* Placing of the memory
+/*-------------------------------------------------------------------------------------------------------*/
+initialize by copy with packing=none { rw, ro section D, ro section D_1, ro section D_2 };
+do not initialize  { section .*.noinit };
+                                    
+place at address mem:___ICFEDIT_INTERRUPT_TABLE_start__ { ro section .nmivec, ro section .exceptvect, ro section .resetvect };
+
+"ROM16":place in ROM_region16        { ro section .code16*,
+                                       ro section .data16* };
+"RAM16":place in RAM_region16        { rw section .data16*,
+                                       rw section __DLIB_PERTHREAD };
+"ROM24":place in ROM_region24        { ro section .code24*,
+                                       ro section .data24* };
+"RAM24":place in RAM_region24        { rw section .data24* };
+"ROM32":place in ROM_region32        { ro };
+
+place at start of  	ROM_region32     { block SR_SIGNATURE_SECTION };
+									   
+"RAM32":place in RAM_region32        { rw,
+                                       ro section D,
+                                       ro section D_1,
+                                       ro section D_2 };
+
+// The Heap and Stack memory shall be placed at the end of the RAM memory and before the reset signature
+// IAP uses the stack memory for code execution and this stack memory shall not be overlap with the data memory used by the application. 
+// If the Stack and Heap memory's are placed at the end of the RAM then it will never overwrite the Data memory of the application
+place at end of RAM_region32         {block HEAP,
+                                      block STACKS};
+
+/*------------ End of memory placing       ----------------------------------------------------------*/

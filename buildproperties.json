@@ -1,0 +1,10 @@
+{
+	"$schema": "https://github.whirlpool.com/pages/gpo-electronics/WP.BinaryManager/BuildProperties/buildproperties-schema.json#",
+	"ControlType": "ACU",
+	"Category": "Dishwasher",
+	"DistributionStatus": "Debug",
+	"Node": 1,
+	"ProjectName": "VICTORIA ACU",
+	"SoftwareArchitecture": "Nucleus",
+	"SoftwareFileName": "VICTORIA_ACU.s19"
+}
